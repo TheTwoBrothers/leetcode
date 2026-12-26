@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/TheTwoBrothers/leetcode/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1386-cinema-seat-allocation](https://github.com/TheTwoBrothers/leetcode/tree/master/1386-cinema-seat-allocation) |
 | [1590-make-sum-divisible-by-p](https://github.com/TheTwoBrothers/leetcode/tree/master/1590-make-sum-divisible-by-p) |
+| [1857-largest-color-value-in-a-directed-graph](https://github.com/TheTwoBrothers/leetcode/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/TheTwoBrothers/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2747-count-zero-request-servers](https://github.com/TheTwoBrothers/leetcode/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/TheTwoBrothers/leetcode/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -124,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/TheTwoBrothers/leetcode/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/TheTwoBrothers/leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/TheTwoBrothers/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1857-largest-color-value-in-a-directed-graph](https://github.com/TheTwoBrothers/leetcode/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [1927-sum-game](https://github.com/TheTwoBrothers/leetcode/tree/master/1927-sum-game) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/TheTwoBrothers/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/TheTwoBrothers/leetcode/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1406-stone-game-iii](https://github.com/TheTwoBrothers/leetcode/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/TheTwoBrothers/leetcode/tree/master/1510-stone-game-iv) |
 | [1563-stone-game-v](https://github.com/TheTwoBrothers/leetcode/tree/master/1563-stone-game-v) |
+| [1857-largest-color-value-in-a-directed-graph](https://github.com/TheTwoBrothers/leetcode/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [1872-stone-game-viii](https://github.com/TheTwoBrothers/leetcode/tree/master/1872-stone-game-viii) |
 | [2050-parallel-courses-iii](https://github.com/TheTwoBrothers/leetcode/tree/master/2050-parallel-courses-iii) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/TheTwoBrothers/leetcode/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
@@ -167,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/TheTwoBrothers/leetcode/tree/master/0139-word-break) |
+| [1857-largest-color-value-in-a-directed-graph](https://github.com/TheTwoBrothers/leetcode/tree/master/1857-largest-color-value-in-a-directed-graph) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -188,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/TheTwoBrothers/leetcode/tree/master/1267-count-servers-that-communicate) |
+| [1857-largest-color-value-in-a-directed-graph](https://github.com/TheTwoBrothers/leetcode/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [2029-stone-game-ix](https://github.com/TheTwoBrothers/leetcode/tree/master/2029-stone-game-ix) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/TheTwoBrothers/leetcode/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Prefix Sum
@@ -413,6 +418,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1462-course-schedule-iv](https://github.com/TheTwoBrothers/leetcode/tree/master/1462-course-schedule-iv) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/TheTwoBrothers/leetcode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1615-maximal-network-rank](https://github.com/TheTwoBrothers/leetcode/tree/master/1615-maximal-network-rank) |
+| [1857-largest-color-value-in-a-directed-graph](https://github.com/TheTwoBrothers/leetcode/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [2050-parallel-courses-iii](https://github.com/TheTwoBrothers/leetcode/tree/master/2050-parallel-courses-iii) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/TheTwoBrothers/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2360-longest-cycle-in-a-graph](https://github.com/TheTwoBrothers/leetcode/tree/master/2360-longest-cycle-in-a-graph) |
@@ -429,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1462-course-schedule-iv](https://github.com/TheTwoBrothers/leetcode/tree/master/1462-course-schedule-iv) |
+| [1857-largest-color-value-in-a-directed-graph](https://github.com/TheTwoBrothers/leetcode/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [2050-parallel-courses-iii](https://github.com/TheTwoBrothers/leetcode/tree/master/2050-parallel-courses-iii) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/TheTwoBrothers/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2360-longest-cycle-in-a-graph](https://github.com/TheTwoBrothers/leetcode/tree/master/2360-longest-cycle-in-a-graph) |
@@ -594,6 +601,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/TheTwoBrothers/leetcode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
+| [1857-largest-color-value-in-a-directed-graph](https://github.com/TheTwoBrothers/leetcode/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [2050-parallel-courses-iii](https://github.com/TheTwoBrothers/leetcode/tree/master/2050-parallel-courses-iii) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/TheTwoBrothers/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 <!---LeetCode Topics End-->
