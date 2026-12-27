@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/TheTwoBrothers/leetcode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/TheTwoBrothers/leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [2115-find-all-possible-recipes-from-given-supplies](https://github.com/TheTwoBrothers/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
+| [2281-sum-of-total-strength-of-wizards](https://github.com/TheTwoBrothers/leetcode/tree/master/2281-sum-of-total-strength-of-wizards) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/TheTwoBrothers/leetcode/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/TheTwoBrothers/leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [2680-maximum-or](https://github.com/TheTwoBrothers/leetcode/tree/master/2680-maximum-or) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/TheTwoBrothers/leetcode/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1590-make-sum-divisible-by-p](https://github.com/TheTwoBrothers/leetcode/tree/master/1590-make-sum-divisible-by-p) |
 | [1872-stone-game-viii](https://github.com/TheTwoBrothers/leetcode/tree/master/1872-stone-game-viii) |
+| [2281-sum-of-total-strength-of-wizards](https://github.com/TheTwoBrothers/leetcode/tree/master/2281-sum-of-total-strength-of-wizards) |
 | [2448-minimum-cost-to-make-array-equal](https://github.com/TheTwoBrothers/leetcode/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [2680-maximum-or](https://github.com/TheTwoBrothers/leetcode/tree/master/2680-maximum-or) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/TheTwoBrothers/leetcode/tree/master/3737-count-subarrays-with-majority-element-i) |
@@ -573,6 +575,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/TheTwoBrothers/leetcode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/TheTwoBrothers/leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2104-sum-of-subarray-ranges](https://github.com/TheTwoBrothers/leetcode/tree/master/2104-sum-of-subarray-ranges) |
+| [2281-sum-of-total-strength-of-wizards](https://github.com/TheTwoBrothers/leetcode/tree/master/2281-sum-of-total-strength-of-wizards) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/TheTwoBrothers/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Bracket Sequences
 |  |
@@ -598,6 +601,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/TheTwoBrothers/leetcode/tree/master/2104-sum-of-subarray-ranges) |
+| [2281-sum-of-total-strength-of-wizards](https://github.com/TheTwoBrothers/leetcode/tree/master/2281-sum-of-total-strength-of-wizards) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/TheTwoBrothers/leetcode/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 ## Kosaraju's Algorithm
 |  |
