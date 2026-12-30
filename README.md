@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/TheTwoBrothers/leetcode/tree/master/0486-predict-the-winner) |
 | [0523-continuous-subarray-sum](https://github.com/TheTwoBrothers/leetcode/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/TheTwoBrothers/leetcode/tree/master/0525-contiguous-array) |
+| [0526-beautiful-arrangement](https://github.com/TheTwoBrothers/leetcode/tree/master/0526-beautiful-arrangement) |
 | [0679-24-game](https://github.com/TheTwoBrothers/leetcode/tree/master/0679-24-game) |
 | [0835-image-overlap](https://github.com/TheTwoBrothers/leetcode/tree/master/0835-image-overlap) |
 | [0877-stone-game](https://github.com/TheTwoBrothers/leetcode/tree/master/0877-stone-game) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/TheTwoBrothers/leetcode/tree/master/0264-ugly-number-ii) |
 | [0337-house-robber-iii](https://github.com/TheTwoBrothers/leetcode/tree/master/0337-house-robber-iii) |
 | [0486-predict-the-winner](https://github.com/TheTwoBrothers/leetcode/tree/master/0486-predict-the-winner) |
+| [0526-beautiful-arrangement](https://github.com/TheTwoBrothers/leetcode/tree/master/0526-beautiful-arrangement) |
 | [0678-valid-parenthesis-string](https://github.com/TheTwoBrothers/leetcode/tree/master/0678-valid-parenthesis-string) |
 | [0877-stone-game](https://github.com/TheTwoBrothers/leetcode/tree/master/0877-stone-game) |
 | [0940-distinct-subsequences-ii](https://github.com/TheTwoBrothers/leetcode/tree/master/0940-distinct-subsequences-ii) |
@@ -465,6 +467,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0222-count-complete-tree-nodes](https://github.com/TheTwoBrothers/leetcode/tree/master/0222-count-complete-tree-nodes) |
+| [0526-beautiful-arrangement](https://github.com/TheTwoBrothers/leetcode/tree/master/0526-beautiful-arrangement) |
 | [0672-bulb-switcher-ii](https://github.com/TheTwoBrothers/leetcode/tree/master/0672-bulb-switcher-ii) |
 | [1371-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/TheTwoBrothers/leetcode/tree/master/1371-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [1386-cinema-seat-allocation](https://github.com/TheTwoBrothers/leetcode/tree/master/1386-cinema-seat-allocation) |
@@ -513,6 +516,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0047-permutations-ii](https://github.com/TheTwoBrothers/leetcode/tree/master/0047-permutations-ii) |
 | [0301-remove-invalid-parentheses](https://github.com/TheTwoBrothers/leetcode/tree/master/0301-remove-invalid-parentheses) |
+| [0526-beautiful-arrangement](https://github.com/TheTwoBrothers/leetcode/tree/master/0526-beautiful-arrangement) |
 | [0679-24-game](https://github.com/TheTwoBrothers/leetcode/tree/master/0679-24-game) |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/TheTwoBrothers/leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/TheTwoBrothers/leetcode/tree/master/3348-smallest-divisible-digit-product-ii) |
@@ -635,5 +639,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bitmask
 |  |
 | ------- |
+| [0526-beautiful-arrangement](https://github.com/TheTwoBrothers/leetcode/tree/master/0526-beautiful-arrangement) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/TheTwoBrothers/leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
