@@ -23,8 +23,8 @@ class Solution {
             int x = (int)curr[1];
             int y = (int)curr[2];
 
-            if(time > dist[x][y])
-                continue;
+            // if(time > dist[x][y])
+            //     continue;
 
             if(x == n-1 && y == m-1)
                 return (int)time;
